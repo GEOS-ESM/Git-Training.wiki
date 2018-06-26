@@ -4,3 +4,9 @@
 
 [CVS to Git cheet-sheet](https://www.drupal.org/node/1014038)
 
+Gory details:
+
+[Git internals](https://git-scm.com/book/en/v1/Git-Internals)
+
+[Git internals](https://medium.com/@pawan_rawal/demystifying-git-internals-a004f0425a70)
+
